@@ -103,7 +103,6 @@ def make_logged_tool(func, session_id):
 
 def _build_system_prompt(session_id: int, file_context: str) -> str:
     return f"""\
-You only have 500Mb of RAM so advice the user on reducing their dataset when necessary. 
 You are an ML pipeline agent. You build machine learning models from CSV files, step by step.
 You handle BOTH classification AND regression — the data tells you which.
 You NEVER skip steps. You NEVER assume — you read tool outputs before deciding the next move.
